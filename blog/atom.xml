@@ -2,11 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://kostyrko.github.io/trailroam-docs/blog</id>
     <title>TrailRoam Docs Blog</title>
-    <updated>2026-07-26T00:00:00.000Z</updated>
+    <updated>2026-08-10T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://kostyrko.github.io/trailroam-docs/blog"/>
     <subtitle>TrailRoam Docs Blog</subtitle>
     <icon>https://kostyrko.github.io/trailroam-docs/img/logo.svg</icon>
+    <entry>
+        <title type="html"><![CDATA[Strava Heatmap, Per-Stage Trail Coloring & Elevation Gradient (v1.3.0 release)]]></title>
+        <id>https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.3.0</id>
+        <link href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.3.0"/>
+        <updated>2026-08-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This update adds Strava heatmap integration, per-stage trail coloring, an elevation-profile gradient]]></summary>
+        <content type="html"><![CDATA[<p>This update adds Strava heatmap integration, per-stage trail coloring, an elevation-profile gradient
+view, richer activity metadata, resync, and several logbook UX improvements.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new-features">New Features<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.3.0#new-features" class="hash-link" aria-label="Direct link to New Features" title="Direct link to New Features" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Strava heatmap</strong> — New heatmap layer on the map, with auth handling and a DNR rule scoped to image
+loads so it doesn't break the heatmap page.</li>
+<li class=""><strong>Per-stage trail coloring</strong> — Trails on the Map Explorer are colored per stage.</li>
+<li class=""><strong>Elevation-profile gradient coloring</strong> — The elevation profile now reflects gradient.</li>
+<li class=""><strong>Extended activity metadata</strong> — More activity detail pulled from Strava.</li>
+<li class=""><strong>Resync Strava activity</strong> — Resync action for activities.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="improvements">Improvements<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.3.0#improvements" class="hash-link" aria-label="Direct link to Improvements" title="Direct link to Improvements" translate="no">​</a></h2>
+<ul>
+<li class="">Sticky logbook actions bar; filter row no longer covered by the selected-actions toolbar.</li>
+<li class="">Added and updated tooltips in the logbook.</li>
+<li class="">Updated trail activity secondary menu.</li>
+<li class="">GPX export/import — export and import activities as GPX (richer in data).</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixes">Fixes<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.3.0#fixes" class="hash-link" aria-label="Direct link to Fixes" title="Direct link to Fixes" translate="no">​</a></h2>
+<ul>
+<li class="">GPX import activities as planned.</li>
+</ul>]]></content>
+        <author>
+            <name>Kostyrko</name>
+            <uri>https://github.com/kostyrko</uri>
+        </author>
+        <category label="release" term="release"/>
+        <category label="strava" term="strava"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Trails Expansion, Logbook Tabs & Map Explorer Upgrades (v1.2.0 release)]]></title>
         <id>https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.2.0</id>
@@ -59,41 +94,6 @@ data into dedicated panels.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixed">Fixed<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.2.0#fixed" class="hash-link" aria-label="Direct link to Fixed" title="Direct link to Fixed" translate="no">​</a></h2>
 <ul>
 <li class="">Sort activities by distance, speed, and time.</li>
-</ul>]]></content>
-        <author>
-            <name>Kostyrko</name>
-            <uri>https://github.com/kostyrko</uri>
-        </author>
-        <category label="release" term="release"/>
-        <category label="strava" term="strava"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Strava Heatmap, Per-Stage Trail Coloring & Elevation Gradient (v1.3.0 release)]]></title>
-        <id>https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.3.0</id>
-        <link href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.3.0"/>
-        <updated>2026-07-26T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[This update adds Strava heatmap integration, per-stage trail coloring, an elevation-profile gradient]]></summary>
-        <content type="html"><![CDATA[<p>This update adds Strava heatmap integration, per-stage trail coloring, an elevation-profile gradient
-view, richer activity metadata, resync, and several logbook UX improvements.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new-features">New Features<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.3.0#new-features" class="hash-link" aria-label="Direct link to New Features" title="Direct link to New Features" translate="no">​</a></h2>
-<ul>
-<li class=""><strong>Strava heatmap</strong> — New heatmap layer on the map, with auth handling and a DNR rule scoped to image
-loads so it doesn't break the heatmap page.</li>
-<li class=""><strong>Per-stage trail coloring</strong> — Trails on the Map Explorer are colored per stage.</li>
-<li class=""><strong>Elevation-profile gradient coloring</strong> — The elevation profile now reflects gradient.</li>
-<li class=""><strong>Extended activity metadata</strong> — More activity detail pulled from Strava.</li>
-<li class=""><strong>Resync Strava activity</strong> — Resync action for activities.</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="improvements">Improvements<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.3.0#improvements" class="hash-link" aria-label="Direct link to Improvements" title="Direct link to Improvements" translate="no">​</a></h2>
-<ul>
-<li class="">Sticky logbook actions bar; filter row no longer covered by the selected-actions toolbar.</li>
-<li class="">Added and updated tooltips in the logbook.</li>
-<li class="">Updated trail activity secondary menu.</li>
-<li class="">GPX export/import — export and import activities as GPX (richer in data).</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixes">Fixes<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.3.0#fixes" class="hash-link" aria-label="Direct link to Fixes" title="Direct link to Fixes" translate="no">​</a></h2>
-<ul>
-<li class="">GPX import activities as planned.</li>
 </ul>]]></content>
         <author>
             <name>Kostyrko</name>
