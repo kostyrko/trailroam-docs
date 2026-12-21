@@ -39,6 +39,15 @@ Click any activity to open a side panel with:
 - **GPX download** button
 - **Open on Strava** link
 
+## Create Route
+
+Open **Map Explorer → Create Route** and click the map to add waypoints. Drag a point to move it. Click a straight segment to split it. Give the route a name and choose **Save Route**.
+
+- **Follow trails** sends waypoints and your routing profile to BRouter to find paths.
+- **Fetch elevation data** lets Open-Meteo look up missing heights using route coordinates when you save. Turn it off to skip that request. This preference is independent of routing and persists in this browser.
+
+See [Privacy & Data](privacy.md) for details.
+
 ## GPX Export
 
 Export any activity as a GPX 1.1 file. Bulk export selected activities as a zip archive.

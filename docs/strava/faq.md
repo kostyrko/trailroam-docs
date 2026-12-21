@@ -5,13 +5,13 @@ sidebar_position: 6
 # FAQ
 
 ### Do I need a TrailRoam account?
-No. There is no account system. Everything runs locally in your browser.
+No. Your library is stored in this browser. You need a Strava session to sync.
 
 ### Does TrailRoam have access to my Strava password?
-No. Sync works by opening Strava in a new tab — your browser session handles authentication. TrailRoam never stores or sees your credentials.
+TrailRoam uses your existing session for sync and Strava heatmap cookies for tile access. It does not ask for your password.
 
-### Is my GPS data uploaded anywhere?
-No. All activities and routes stay in your browser's local IndexedDB. The only network requests are for map tiles and Strava sync.
+### When do coordinates leave my browser?
+Routing sends waypoints to BRouter. Saving a planned route with missing elevations can send route coordinates to Open-Meteo, even with routing off. Photon may receive a selected point to suggest a place name. Map providers receive requests for the area you view. See [Privacy & Data](privacy.md) for controls and details.
 
 ### How do I sync activities?
 Click **Sync Strava** in the header, then select **Sync activities**. TrailRoam opens Strava and fetches your activities.

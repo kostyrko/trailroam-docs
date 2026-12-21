@@ -13,8 +13,8 @@ Browse your Strava activities on a single interactive map. View GPS routes, expl
 - **Activities List** — Search, filter by sport type and date, sort by any column
 - **Activity Details** — Click any activity to see a speed-colored map, elevation profile, and metrics
 - **GPX Export/Import** — Download individual or bulk GPX files, import external GPX routes
-- **Local Storage** — All data stays in your browser's IndexedDB. Nothing is uploaded anywhere
-- **Privacy First** — No account needed, no cloud sync, no data collection
+- **Create Route** — Draw and edit routes, follow trails or use straight lines, and choose whether to fetch missing elevations.
+- **Local Storage** — Your activity library is stored in this browser. [Privacy & Data](privacy.md) explains the services used by online features.
 
 ## Quick Start
 

@@ -14,22 +14,24 @@ TrailRoam stores all imported data **locally in your browser** using IndexedDB (
 - Sync history
 - App settings
 
-## No Data Upload
+## Online features
 
-- **No route or activity data is ever uploaded to any server**
-- No TrailRoam account is needed
-- No cloud sync
-- No analytics or tracking
+TrailRoam has no cloud account, backend or analytics. Your browser contacts the following services directly. They receive your IP address and the information needed for each request.
 
-## What Leaves Your Browser
+| Feature | What gets sent |
+|---|---|
+| Sync and resync | Strava receives authenticated requests for activity lists and tracks using your current session. TrailRoam does not ask for your password. |
+| Maps | OpenFreeMap, OpenTopoMap, VersaTiles or Esri receive tile requests for the area and zoom level you view. |
+| Strava heatmap | TrailRoam checks access and requests heatmap tiles using Strava cookies. |
+| Place search | Photon (Komoot) receives search text as you type. Recognized coordinate pairs are parsed locally. When you select a map point to save a place, Photon can receive those coordinates to suggest a name. |
+| Follow trails | BRouter receives waypoint coordinates and your routing profile when calculating paths. |
+| Fetch elevation data | If elevation data is incomplete, saving a planned route can send route coordinates to Open-Meteo. This includes imported routes you edit. |
 
-The only external requests are:
-- **Map tile requests** to OpenFreeMap and OpenTopoMap (for displaying the basemap)
-- **Strava API calls** during sync (same-origin from your browser session)
+## Control route lookups
 
-## Strava Session
+In **Map Explorer → Create Route**, switch off **Follow trails** before drawing to connect points with straight lines. Separately, switch off **Fetch elevation data** before saving to skip Open-Meteo. This option starts on and remembers your choice in this browser. Matching elevations you already have are preserved. Viewing maps still requests map tiles.
 
-When you sync, TrailRoam opens Strava in a new tab. Your existing browser session handles authentication. TrailRoam never stores or transmits your Strava credentials.
+See the [full privacy policy](https://github.com/kostyrko/trailroam-for-strava/blob/main/PRIVACY.md) for storage and deletion details.
 
 ## Inspecting Stored Data
 
