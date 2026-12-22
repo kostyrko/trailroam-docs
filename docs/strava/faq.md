@@ -11,7 +11,7 @@ No. Your library is stored in this browser. You need a Strava session to sync.
 TrailRoam uses your existing session for sync and Strava heatmap cookies for tile access. It does not ask for your password.
 
 ### When do coordinates leave my browser?
-Routing sends waypoints to BRouter. Saving a planned route with missing elevations can send route coordinates to Open-Meteo, even with routing off. Photon may receive a selected point to suggest a place name. Map providers receive requests for the area you view. See [Privacy & Data](privacy.md) for controls and details.
+Routing sends waypoints to BRouter. Drawing, editing or saving a planned route with missing elevations can send route coordinates to Open-Meteo, even with routing off. Photon may receive a selected point to suggest a place name. Map providers receive requests for the area you view. See [Privacy & Data](privacy.md) for controls and details.
 
 ### How do I sync activities?
 Click **Sync Strava** in the header, then select **Sync activities**. TrailRoam opens Strava and fetches your activities.

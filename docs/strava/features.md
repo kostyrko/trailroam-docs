@@ -44,7 +44,9 @@ Click any activity to open a side panel with:
 Open **Map Explorer → Create Route** and click the map to add waypoints. Drag a point to move it. Click a straight segment to split it. Give the route a name and choose **Save Route**.
 
 - **Follow trails** sends waypoints and your routing profile to BRouter to find paths.
-- **Fetch elevation data** lets Open-Meteo look up missing heights using route coordinates when you save. Turn it off to skip that request. This preference is independent of routing and persists in this browser.
+- **Fetch missing elevation** lets Open-Meteo look up missing heights using route coordinates while you draw, edit or save. Turn it off to skip that request. This preference is independent of routing and persists in this browser.
+
+When heights are available, select **Elevation profile** to see a chart of the current route. Select **Show points** to switch back. If the elevation service is slow, your route may save without a profile.
 
 See [Privacy & Data](privacy.md) for details.
 

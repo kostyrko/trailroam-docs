@@ -25,11 +25,11 @@ TrailRoam has no cloud account, backend or analytics. Your browser contacts the 
 | Strava heatmap | TrailRoam checks access and requests heatmap tiles using Strava cookies. |
 | Place search | Photon (Komoot) receives search text as you type. Recognized coordinate pairs are parsed locally. When you select a map point to save a place, Photon can receive those coordinates to suggest a name. |
 | Follow trails | BRouter receives waypoint coordinates and your routing profile when calculating paths. |
-| Fetch elevation data | If elevation data is incomplete, saving a planned route can send route coordinates to Open-Meteo. This includes imported routes you edit. |
+| Fetch missing elevation | If elevation data is incomplete, drawing, editing or saving a planned route can send route coordinates to Open-Meteo. This includes imported routes you edit. |
 
 ## Control route lookups
 
-In **Map Explorer → Create Route**, switch off **Follow trails** before drawing to connect points with straight lines. Separately, switch off **Fetch elevation data** before saving to skip Open-Meteo. This option starts on and remembers your choice in this browser. Matching elevations you already have are preserved. Viewing maps still requests map tiles.
+In **Map Explorer → Create Route**, switch off **Follow trails** before drawing to connect points with straight lines. Separately, switch off **Fetch missing elevation** before drawing or editing to skip Open-Meteo. This option starts on and remembers your choice in this browser. Matching elevations you already have are preserved. Viewing maps still requests map tiles.
 
 See the [full privacy policy](https://github.com/kostyrko/trailroam-for-strava/blob/main/PRIVACY.md) for storage and deletion details.
 
