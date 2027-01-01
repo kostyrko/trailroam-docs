@@ -4,10 +4,83 @@
         <title>TrailRoam Docs Blog</title>
         <link>https://kostyrko.github.io/trailroam-docs/blog</link>
         <description>TrailRoam Docs Blog</description>
-        <lastBuildDate>Mon, 10 Aug 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[Explored Areas, Hiking Map & Strava Archive Import (v2.1.0 release)]]></title>
+            <link>https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v2.1.0</link>
+            <guid>https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v2.1.0</guid>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[See where you've been, find what you haven't explored yet, and browse your activities on a new hiking map.]]></description>
+            <content:encoded><![CDATA[<p>See where you've been, find what you haven't explored yet, and browse your activities on a new hiking map.</p>
+<p>If you install TrailRoam from the Chrome Web Store, this update also brings the changes from 2.0.1, which was released only on GitHub.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new-features">New Features<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v2.1.0#new-features" class="hash-link" aria-label="Direct link to New Features" title="Direct link to New Features" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Hiking map</strong> — Choose <strong>Hiking (Maptoolkit)</strong> in the map layers for contours, hill shading and marked trails.</li>
+<li class=""><strong>Explored areas</strong> — The hexagon button on the map darkens places you haven't visited. Or switch to explorer tiles to see your largest square and largest cluster.</li>
+<li class=""><strong>When was I here?</strong> — Right-click the map, or open a saved place, to list every recorded activity that passed that spot.</li>
+<li class=""><strong>Backup reminder</strong> — In <strong>Settings</strong>, choose how often and at what time TrailRoam should remind you to back up. It is off until you turn it on.</li>
+<li class=""><strong>Strava archive import (beta)</strong> — Bring in your history from the ZIP that Strava sends when you download your account data. TrailRoam reads the file on your computer and does not upload it. This import is new, so back up your library first. Archives in languages other than English may import with less detail.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixes">Fixes<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v2.1.0#fixes" class="hash-link" aria-label="Direct link to Fixes" title="Direct link to Fixes" translate="no">​</a></h2>
+<ul>
+<li class="">Map Explorer no longer stays empty with an endless loading circle at the start of a year. Large libraries now open with your latest 12 months instead of "This year".</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also-included-from-201">Also Included from 2.0.1<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v2.1.0#also-included-from-201" class="hash-link" aria-label="Direct link to Also Included from 2.0.1" title="Direct link to Also Included from 2.0.1" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Delete all my data</strong> — A new button in <strong>Settings</strong> removes everything TrailRoam stores in your browser, including saved places, planned routes, trails and imported files.</li>
+<li class=""><strong>Stop sync</strong> — Stop a sync while it's running. Data imported so far is kept.</li>
+<li class=""><strong>Safer backups</strong> — A failed restore no longer erases your current library. Backups of large libraries are more reliable, and you see an error if one fails.</li>
+<li class=""><strong>Cleaner deletion</strong> — Deleting an activity now also deletes its full GPS track. Tracks left behind by earlier versions are removed automatically.</li>
+<li class=""><strong>Strava heatmap cookies</strong> are no longer saved to disk, and those saved by earlier versions are removed.</li>
+<li class=""><strong>Sync</strong> no longer gets stuck when you're logged out of Strava or close its tab.</li>
+<li class=""><strong>GPX export</strong> works for retried routes, which now save the full track. For routes already affected, run <strong>Sync missing routes</strong>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="permissions-and-privacy">Permissions and Privacy<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v2.1.0#permissions-and-privacy" class="hash-link" aria-label="Direct link to Permissions and Privacy" title="Direct link to Permissions and Privacy" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Alarms</strong> (<code>alarms</code>) — Marks the toolbar icon when a backup reminder is due.</li>
+<li class=""><strong>Unlimited storage</strong> (<code>unlimitedStorage</code>) — Keeps Chrome from removing your library when disk space is low.</li>
+<li class="">Maptoolkit receives requests for the area you view when you use the hiking map, and terrain shading loads from Mapterhorn. See <a class="" href="https://kostyrko.github.io/trailroam-docs/docs/strava/privacy">Privacy &amp; Data</a>.</li>
+</ul>
+<p>Before upgrading, you can save a local backup in <strong>Settings</strong>.</p>]]></content:encoded>
+            <category>release</category>
+            <category>strava</category>
+        </item>
+        <item>
+            <title><![CDATA[Create Routes in Map Explorer (v2.0.0 release)]]></title>
+            <link>https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v2.0.0</link>
+            <guid>https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v2.0.0</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Plan your next route in Map Explorer alongside the activities you've already recorded. Start with a blank map or a planned GPX track, edit the route, then export it as a GPX file.]]></description>
+            <content:encoded><![CDATA[<p>Plan your next route in Map Explorer alongside the activities you've already recorded. Start with a blank map or a planned GPX track, edit the route, then export it as a GPX file.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="create-and-edit-routes">Create and Edit Routes<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v2.0.0#create-and-edit-routes" class="hash-link" aria-label="Direct link to Create and Edit Routes" title="Direct link to Create and Edit Routes" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Follow trails or draw straight lines</strong> — Choose a sport and routing profile, then turn on <strong>Follow trails</strong> to follow roads and paths, or connect waypoints with straight lines.</li>
+<li class=""><strong>Waypoint editing</strong> — Click to add several points in a row. Drag a waypoint to move it, click a straight segment to split it, or delete an endpoint to make its neighbor the new start or finish.</li>
+<li class=""><strong>Undo and redo</strong> — Step back and forth through your edits, and hide other routes while drawing.</li>
+<li class=""><strong>Distance and elevation</strong> — Review the distance and, when heights are available, the elevation profile.</li>
+<li class=""><strong>Saved routes</strong> — Save a route with a name and planned date.</li>
+<li class=""><strong>Routing status</strong> — See when a route is being calculated. If the routing service stays busy, you can keep editing the straight segment.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="logbook-maps-and-sync">Logbook, Maps and Sync<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v2.0.0#logbook-maps-and-sync" class="hash-link" aria-label="Direct link to Logbook, Maps and Sync" title="Direct link to Logbook, Maps and Sync" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Activity details from the All tab</strong> — Click an activity row to open its details, or use the map icon to see its route. Both activity lists mark entries without a recorded track.</li>
+<li class=""><strong>Trail details</strong> — They open on the right in Logbook and Map Explorer. Map filters now apply to trails more consistently.</li>
+<li class=""><strong>Large Strava imports</strong> — Progress is saved in batches. If Strava limits requests, TrailRoam shows when to retry if available. Use <strong>Sync activities</strong> for missing activities or <strong>Sync missing routes</strong> for missing tracks.</li>
+<li class=""><strong>Accessibility</strong> — Better contrast, keyboard navigation and map controls.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="route-planning-and-privacy">Route Planning and Privacy<a href="https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v2.0.0#route-planning-and-privacy" class="hash-link" aria-label="Direct link to Route Planning and Privacy" title="Direct link to Route Planning and Privacy" translate="no">​</a></h2>
+<p>Saved routes live in your browser. Two optional lookups use external services:</p>
+<ul>
+<li class=""><strong>Follow trails</strong> sends waypoint coordinates and the routing profile to BRouter.</li>
+<li class=""><strong>Fetch missing elevation</strong> sends route coordinates to Open-Meteo when heights are missing as you draw, edit or save. It is on by default and independent of <strong>Follow trails</strong>. Turn it off before drawing to skip that lookup. TrailRoam remembers your choice.</li>
+</ul>
+<p>See <a class="" href="https://kostyrko.github.io/trailroam-docs/docs/strava/features#create-route">Create Route</a> and <a class="" href="https://kostyrko.github.io/trailroam-docs/docs/strava/privacy">Privacy &amp; Data</a> for details.</p>]]></content:encoded>
+            <category>release</category>
+            <category>strava</category>
+        </item>
         <item>
             <title><![CDATA[Strava Heatmap, Per-Stage Trail Coloring & Elevation Gradient (v1.3.0 release)]]></title>
             <link>https://kostyrko.github.io/trailroam-docs/blog/trailroam-for-strava-v1.3.0</link>
