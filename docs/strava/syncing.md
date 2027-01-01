@@ -8,18 +8,24 @@ TrailRoam imports your Strava activities using your existing browser session —
 
 ## How It Works
 
-1. The extension opens `strava.com/dashboard` in a new tab
-2. If you're logged into Strava, the content script fetches your activity list and GPS routes
-3. If you're not logged in, Strava redirects to its login page
-4. After syncing, data is stored locally in IndexedDB
+1. Log in to [strava.com](https://www.strava.com) in the same browser
+2. In TrailRoam, click **Sync Strava** in the header and choose **Sync activities**. The same actions are in **Settings**
+3. TrailRoam opens Strava in a new tab and downloads your activity list and GPS routes there
+4. Keep both TrailRoam and the Strava tab open until the sync finishes. TrailRoam shows the progress
+5. Your activities are saved in this browser
+
+If you're not logged in, the sync stops and TrailRoam asks you to log in to Strava and start again.
 
 ## Sync Actions
 
-### Sync New Activities
-Opens Strava and fetches new activities incrementally — it detects already-synced activities and stops pagination early.
+### Sync Activities
+Fetches activities that are not in your library yet, with their GPS routes. Activities you already have are not downloaded again.
 
 ### Sync Missing Routes
-Fetches GPS routes for activities that were imported without route data.
+Fetches GPS routes for activities that don't have one yet, for example after a paused sync. For a single activity, use **Retry sync** in its ⋮ menu in the Logbook.
+
+### Resync One Activity
+Open the activity's details and choose **Resync data from Strava** to fetch its route and recorded data again.
 
 ### Clear and Re-sync
 Deletes local activities and routes, then starts a fresh import from Strava. Activities you imported from GPX, FIT or TCX files are deleted too, and Strava can't restore files that were never uploaded there. Back up your library first.
@@ -43,10 +49,20 @@ This import is new, so back up your library first. Archives in languages other t
 
 ## What Gets Synced
 
-- Activity metadata: name, date, sport type, distance, moving time, elevation
-- GPS route coordinates (where available)
-- Per-point elevation and distance data (where available)
+- Name, date, sport type, distance, moving time and elevation gain
+- GPS route with elevation and distance along it, where available
+- Average, minimum and maximum heart rate, maximum speed and average temperature, where recorded
+
+Photos, comments and kudos are not synced. Sync only reads from Strava: edits and deletions in TrailRoam don't change anything there.
 
 ## Rate Limiting
 
-Strava's API has rate limits. The sync script respects these and retries automatically. If you have thousands of activities, the initial sync may take several minutes. If a large sync pauses, keep your data and follow the retry guidance, or [import a Strava archive](#import-a-strava-archive-beta) instead.
+Strava limits how many requests it accepts in a short time, so a large first sync can pause. TrailRoam saves progress in batches, keeps what it has already imported and shows when to try again if Strava says so. It does not resume by itself.
+
+After a pause:
+
+1. Keep your local data. Don't clear it
+2. Run **Sync activities** again if activities are missing
+3. Run **Sync missing routes** if routes are missing
+
+If sync keeps having problems, [import a Strava archive](#import-a-strava-archive-beta) instead.
