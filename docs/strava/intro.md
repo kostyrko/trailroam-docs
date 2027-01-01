@@ -8,17 +8,23 @@ Browse your Strava activities on a single interactive map. View GPS routes, expl
 
 ## Key Features
 
-- **Map Explorer** — View all your Strava GPS routes on one map with OpenFreeMap basemap
+- **Map Explorer** — View all your Strava GPS routes on one map, with street, topographic, hiking and satellite basemaps
 - **Heatmap** — Visualize route density across all your activities
+- **Explored Areas** — See which places you haven't visited yet, or collect explorer tiles
+- **When Was I Here?** — Right-click the map to list every recorded activity that passed that spot
 - **Activities List** — Search, filter by sport type and date, sort by any column
 - **Activity Details** — Click any activity to see a speed-colored map, elevation profile, and metrics
-- **GPX Export/Import** — Download individual or bulk GPX files, import external GPX routes
+- **GPX Export/Import** — Download individual or bulk GPX files, import GPX, FIT and TCX files
+- **Strava Archive Import (beta)** — Bring in your history from the ZIP Strava sends you
 - **Create Route** — Draw and edit routes, follow trails or use straight lines, and choose whether to fetch missing elevations.
+- **Backup** — Save your library to a local file, with an optional reminder
 - **Local Storage** — Your activity library is stored in this browser. [Privacy & Data](privacy.md) explains the services used by online features.
+
+See the [release notes](/blog) for what's new in each version.
 
 ## Quick Start
 
 1. [Install the extension](installation.md) from Chrome Web Store
 2. [Sync your Strava activities](syncing.md)
 3. Open the **Map Explorer** to see your routes
-4. Browse the **Activities** page to search and filter
+4. Browse the **Logbook** to search and filter

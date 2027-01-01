@@ -8,8 +8,10 @@ sidebar_position: 4
 
 Open the **Map Explorer** to see all your GPS routes overlaid on a single map. Routes are color-coded by sport type. Click any route to see details, or use the filter toolbar to show only specific activities.
 
-- **Basemap**: Switch between OpenFreeMap, OpenTopoMap, Esri Satellite, and VersaTiles Aerial
+- **Basemap**: Switch between OpenFreeMap, Outdoor (OpenTopoMap), Hiking (Maptoolkit), Satellite (Esri), and Aerial (VersaTiles). The hiking map shows contours, hill shading and marked trails
 - **Heatmap**: Toggle a route-density heatmap to find your most traveled roads
+- **Strava heatmap**: Show the global Strava heatmap over the map (requires a Strava login)
+- **Explored areas**: See [which places you haven't visited yet](#explored-areas)
 - **Clustering**: At zoomed-out levels, routes are clustered into count circles
 - **Fullscreen**: Expand the map to full viewport
 - **Opacity**: Adjust route line opacity
@@ -17,10 +19,24 @@ Open the **Map Explorer** to see all your GPS routes overlaid on a single map. R
 - **Side panel** shows route list (filter to current map view)
 - **Export** selected routes as GPX files or a zip archive
 
+Large libraries open with your latest 12 months. Change the date range in the filter to see more.
+
+### Explored Areas
+
+The hexagon button on the map offers two views, which also work while you plan a route:
+
+- **Cover unvisited hexagons** darkens everywhere you have not been.
+- **Explorer tiles (squares)** marks the tiles you have visited, with your largest square and largest cluster. These are zoom 14 map tiles, about 1.5 km wide in central Europe. A cluster counts tiles whose four neighbors are visited too.
+
+Both use all recorded activities, whatever filters are set. Planned routes and virtual activities do not count.
+
+### When Was I Here?
+
+Right-click the map and choose **When was I here?** to list every recorded activity that passed that spot. Saved places have the same option. Zoomed out, a click covers a wider area. The list shows the distance used.
 
 ## Activities List
 
-Browse all imported activities in a sortable, filterable table.
+Open the **Logbook** to browse all imported activities in a sortable, filterable table.
 
 - **Search** by activity name
 - **Filter** by sport type (Ride, Run, Hike, Walk, Swim, etc.)
@@ -50,6 +66,11 @@ When heights are available, select **Elevation profile** to see a chart of the c
 
 See [Privacy & Data](privacy.md) for details.
 
+## Import Activities
+
+- **GPX, FIT and TCX files**: Drag files onto the Logbook or click **Import Activity**. Add completed or planned activities without uploading them to Strava.
+- **Strava archive (beta)**: Bring in your whole history from the ZIP Strava sends you. See [Import a Strava Archive](syncing.md#import-a-strava-archive-beta).
+
 ## GPX Export
 
 Export any activity as a GPX 1.1 file. Bulk export selected activities as a zip archive.
@@ -57,7 +78,10 @@ Export any activity as a GPX 1.1 file. Bulk export selected activities as a zip 
 ## Settings
 
 - **Sync** new activities or missing routes
+- **Import Strava archive** (beta) from a ZIP file
 - **Backup** all local data to JSON
+- **Backup reminder**: choose how often and at what time TrailRoam should remind you. It is off until you turn it on. The reminder appears in the app, and the toolbar icon shows “!”. Making a backup starts the interval again
 - **Restore** from a previous backup
-- **Clear** synced data without affecting Strava
+- **Clear** synced data without affecting Strava. This also removes activities you imported from files
+- **Delete all my data** removes everything TrailRoam stores in this browser
 - **Sync History** shows past sync operations

@@ -1,71 +1,95 @@
 import type {ReactNode} from 'react';
 import clsx from 'clsx';
+import Link from '@docusaurus/Link';
 import Heading from '@theme/Heading';
 import styles from './styles.module.css';
 
 type FeatureItem = {
   title: string;
-  Svg: React.ComponentType<React.ComponentProps<'svg'>>;
-  description: ReactNode;
+  description: string;
+  to: string;
+  badge?: string;
 };
 
-const FeatureList: FeatureItem[] = [
+const NewFeatures: FeatureItem[] = [
   {
-    title: 'Easy to Use',
-    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
-    description: (
-      <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
-      </>
-    ),
+    title: 'Hiking map',
+    description: 'Browse your activities on a map with contours, hill shading and marked trails.',
+    to: '/docs/strava/features#map-explorer',
   },
   {
-    title: 'Focus on What Matters',
-    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
-    description: (
-      <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
-      </>
-    ),
+    title: 'Explored areas',
+    description: "See which places you haven't visited yet, or collect explorer tiles.",
+    to: '/docs/strava/features#explored-areas',
   },
   {
-    title: 'Powered by React',
-    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
-    description: (
-      <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
-      </>
-    ),
+    title: 'When was I here?',
+    description: 'Right-click the map to list every recorded activity that passed that spot.',
+    to: '/docs/strava/features#when-was-i-here',
+  },
+  {
+    title: 'Strava archive import',
+    description: 'Bring in your history from the ZIP file Strava sends you.',
+    to: '/docs/strava/syncing#import-a-strava-archive-beta',
+    badge: 'Beta',
   },
 ];
 
-function Feature({title, Svg, description}: FeatureItem) {
+const CoreFeatures: FeatureItem[] = [
+  {
+    title: 'All your activities on one map',
+    description: 'Sync with Strava or import GPX, FIT and TCX files, then filter by sport and date.',
+    to: '/docs/strava/features#map-explorer',
+  },
+  {
+    title: 'Plan routes',
+    description: 'Follow trails or draw straight lines, check the elevation profile and export a GPX file.',
+    to: '/docs/strava/features#create-route',
+  },
+  {
+    title: 'Your library stays in your browser',
+    description: 'No TrailRoam account, ads or analytics. See what each online feature sends.',
+    to: '/docs/strava/privacy',
+  },
+];
+
+function Feature({title, description, to, badge, columns}: FeatureItem & {columns: 3 | 4}) {
   return (
-    <div className={clsx('col col--4')}>
-      <div className="text--center">
-        <Svg className={styles.featureSvg} role="img" />
-      </div>
-      <div className="text--center padding-horiz--md">
-        <Heading as="h3">{title}</Heading>
-        <p>{description}</p>
-      </div>
+    <div className={clsx('col margin-bottom--lg', columns === 4 ? 'col--3' : 'col--4')}>
+      <Link className={clsx('card padding--lg', styles.featureCard)} to={to}>
+        <Heading as="h3">
+          {title}
+          {badge && <span className={clsx('badge badge--secondary', styles.badge)}>{badge}</span>}
+        </Heading>
+        <p className="margin-bottom--none">{description}</p>
+      </Link>
     </div>
   );
 }
 
 export default function HomepageFeatures(): ReactNode {
   return (
-    <section className={styles.features}>
-      <div className="container">
+    <div className={clsx('container', styles.features)}>
+      <section>
+        <Heading as="h2">What you can do with TrailRoam for Strava</Heading>
         <div className="row">
-          {FeatureList.map((props, idx) => (
-            <Feature key={idx} {...props} />
+          {CoreFeatures.map((item) => (
+            <Feature key={item.title} columns={3} {...item} />
           ))}
         </div>
-      </div>
-    </section>
+      </section>
+      <section>
+        <Heading as="h2">New in 2.1</Heading>
+        <div className="row">
+          {NewFeatures.map((item) => (
+            <Feature key={item.title} columns={4} {...item} />
+          ))}
+        </div>
+        <p>
+          Read the release notes for <Link to="/blog/trailroam-for-strava-v2.1.0">2.1.0</Link> and{' '}
+          <Link to="/blog/trailroam-for-strava-v2.0.0">2.0.0</Link>.
+        </p>
+      </section>
+    </div>
   );
 }

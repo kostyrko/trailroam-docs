@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import HomepageFeatures from '@site/src/components/HomepageFeatures';
 
 import styles from './index.module.css';
 
@@ -22,6 +23,11 @@ function HomepageHeader() {
             to="/docs/strava/intro">
             Get Started with TrailRoam for Strava →
           </Link>
+          <Link
+            className="button button--secondary button--lg"
+            href="https://chromewebstore.google.com/detail/gmgjagnoidahjplbkhiibakbpofdoebj">
+            Add to Chrome
+          </Link>
         </div>
       </div>
     </header>
@@ -35,7 +41,9 @@ export default function Home(): ReactNode {
       title={siteConfig.title}
       description="Documentation for TrailRoam browser extensions - browse your activities on a single map.">
       <HomepageHeader />
-      <main />
+      <main>
+        <HomepageFeatures />
+      </main>
     </Layout>
   );
 }
