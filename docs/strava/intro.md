@@ -13,7 +13,9 @@ Browse your Strava activities on a single interactive map. View GPS routes, expl
 - **Explored Areas** — See which places you haven't visited yet, or collect explorer tiles
 - **When Was I Here?** — Right-click the map to list every recorded activity that passed that spot
 - **Activities List** — Search, filter by sport type and date, sort by any column
-- **Activity Details** — Click any activity to see a speed-colored map, elevation profile, and metrics
+- **Trails** — Combine activities into one multi-day trail with a color for each stage
+- **Places** — Save points of interest with notes
+- **Activity Details** — Click any activity to see a speed-colored map, elevation profile, heart rate and other metrics
 - **GPX Export/Import** — Download individual or bulk GPX files, import GPX, FIT and TCX files
 - **Strava Archive Import (beta)** — Bring in your history from the ZIP Strava sends you
 - **Create Route** — Draw and edit routes, follow trails or use straight lines, and choose whether to fetch missing elevations.
